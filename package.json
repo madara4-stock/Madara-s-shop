@@ -1,0 +1,1 @@
+{"name": "madara4-stock", "version": "1.0.0", "description": "A streaming and gaming accounts selling website", "main": "index.js", "scripts": {"test": "echo 'Error: no test specified' && exit 1"}, "author": "madara4-stock", "license": "ISC"}
